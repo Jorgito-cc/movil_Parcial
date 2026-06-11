@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "AgencyClient",
+    "slug": "AgencyClient",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Esta aplicación requiere acceso a tu ubicación para mostrarte las ofertas de trabajo más cercanas en el mapa.",
+        "NSCameraUsageDescription": "Esta aplicación requiere acceso a la cámara para tomar fotos de tu currículum y autocompletar tu perfil con IA."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.AgencyClient",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCfif_NZC8wwhsuqHPV4xFim_bSCDVFqW8"
+        }
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
